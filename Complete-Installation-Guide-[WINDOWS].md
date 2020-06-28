@@ -55,4 +55,5 @@ exports.GOOGLE_API_KEY = 'INSERT API KEY HERE';
 7. Open the Roles.json file
 8. Add the appropriate role names to the moderatorRoles array. Be sure to follow the formatting with commas and quotations:
    - "[role]", "[role2]", "[role3]"
+   - ![](https://i.imgur.com/iTQojSx.png)
 8. Once added, run the bot via the Node terminal with: `node thederpbot.js`
