@@ -40,12 +40,13 @@ Once the necessary programs and keys have been obtained, read the following to g
 1. Clone the Git to your computer
 2. Add a folder within the SRC folder labeled "config"
 ![](https://i.imgur.com/A8tHHef.png)
-3. Within the config folder, add a javascript file named Config.js
+3. Move the Config_Example.js in the SRC folder to the config folder and rename the file to Config.js
 ![](https://i.imgur.com/MV0yDWr.png)
-4. Copy-paste the following into the new config.js file, ensuring to insert the correct information in the required spaces: 
-exports.TOKEN = 'INSERT TOKEN KEY HERE';
-exports.PREFIX = '!';
-exports.GOOGLE_API_KEY = 'INSERT API KEY HERE';
+4. Open the new Config.js file and add the appropriate information. 
+   - To obtain Discord channel and user IDs, you must enable Discord Developer Mode
+   - You can enable discord dev mode by going into Discord Settings > Appearance > Developer Mode
+     ![](https://i.imgur.com/1TRb9Nq.png)
+   - From there, you can right click > Copy ID to obtain the ID's of certain discord elements/users
 3. Open a CMD or Node terminal
 4. Navigate to the bot directory src folder
 5. Initiate an `npm install` command
