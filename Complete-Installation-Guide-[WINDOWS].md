@@ -57,4 +57,30 @@ Once the necessary programs and keys have been obtained, read the following to g
 8. Add the appropriate role names to the moderatorRoles array. Be sure to follow the formatting with commas and quotations:
    - "[role]", "[role2]", "[role3]"
    - ![](https://i.imgur.com/iTQojSx.png)
+   - Here are a list of the default roles. You need to add at least one role from each category to the server and apply them.:
+```{
+    "adminRoles" : [
+        "Tech Support",
+        "Admin",
+        "Administrator"
+    ],
+    "moderatorRoles" : [
+        "Skynet Operator",
+        "Moderator",
+        "Mod",
+        "Ultimate Supreme Owner",
+        "Dev"
+    ],
+    "bannedRoles" : [
+        "Spam Ban",
+        "LockMusic",
+        "Temp Ban"
+    ],
+    "botRoles" : [
+        "Skynet",
+        "Bot",
+        "The Derp Bot"
+    ]
+}
+```
 8. Once added, run the bot via the Node terminal with: `node thederpbot.js`
